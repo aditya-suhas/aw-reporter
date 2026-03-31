@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(grep:*)",
+      "WebSearch",
+      "WebFetch(domain:docs.activitywatch.net)",
+      "Bash(./venv/bin/pip install:*)",
+      "Bash(./venv/bin/python3:*)",
+      "Bash(sqlite3:*)",
+      "Bash(/Users/suhasudayakumaran/aw-reporter/venv/bin/python3:*)",
+      "Bash(launchctl list:*)",
+      "Bash(chmod:*)",
+      "WebFetch(domain:dev.fitbit.com)",
+      "Bash(git -C /Users/suhasudayakumaran/aw-reporter log --oneline -20)",
+      "mcp__ide__getDiagnostics",
+      "Bash(pip3 install:*)",
+      "Bash(source:*)",
+      "Bash(FITBIT_CLIENT_ID=\"23V2DN\" FITBIT_CLIENT_SECRET=\"063a0558e423817fb6222017b9ad3d79\" /Users/suhasudayakumaran/aw-reporter/venv/bin/python3:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs:*)",
+      "Bash(FITBIT_CLIENT_ID=\"23V2DN\" FITBIT_CLIENT_SECRET=\"063a0558e423817fb6222017b9ad3d79\" venv/bin/python3:*)",
+      "Bash(open:*)",
+      "Bash(~/.streamlit/credentials.toml)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(wc:*)",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(launchctl:*)",
+      "Bash(FITBIT_CLIENT_ID=23V2DN FITBIT_CLIENT_SECRET=063a0558e423817fb6222017b9ad3d79 venv/bin/python3:*)",
+      "Bash(venv/bin/python3:*)"
+    ]
+  }
+}

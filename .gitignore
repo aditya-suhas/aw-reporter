@@ -1,0 +1,9 @@
+credentials.json
+token.json
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+logs/
+data/
